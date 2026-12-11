@@ -23,13 +23,6 @@
   <meta name="twitter:title" content="Tal till text på iPhone: prata, få ren text, kopiera | Speech to Text">
   <meta name="twitter:description" content="Så fungerar tal till text på iPhone: inbyggda verktyg, och en app som gör det du säger till text med skiljetecken — utan prenumeration. Gränssnittet är på engelska; du kan prata svenska.">
   <meta name="twitter:image" content="https://speechtotext.tech/images/og-default.png">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#f3efe6">
-  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,123 +51,15 @@
   }
 }
   </script>
-</head><body>
-  <a class="skip" href="#content">Hoppa till innehållet</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="/sv/">
-        <img src="/images/app-icon.png" width="32" height="32" alt="">
-        Speech to Text
-      </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle">
-      <label class="nav-btn" for="nav-toggle">Meny</label>
-      <nav class="site-nav" aria-label="Primary">
-    <a href="/sv/#sa-funkar-det">Så fungerar det</a>
-    <a href="/sv/#funktioner">Funktioner</a>
-    <a href="/sv/#pris">Pris</a>
-    <a href="/sv/#integritet">Integritet</a>
-    <a href="/sv/guider/" aria-current="page">Guider</a>
-        <a class="lang-switch" href="/guides/speech-to-text-iphone/" lang="en">English</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="content">
-    <header class="article-hero">
-      <div class="wrap" style="width:min(calc(100% - 2rem), 42rem)">
-        <p class="kicker-row"><span class="eyebrow" style="margin:0">Guide</span><span>Publicerad 2 december 2026</span></p>
-        <h1>Tal till text på iPhone: prata, få ren text, kopiera</h1>
-        <p class="lede">Så fungerar tal till text på iPhone: inbyggda verktyg, och en app som gör det du säger till text med skiljetecken — utan prenumeration. Gränssnittet är på engelska; du kan prata svenska.</p>
-      </div>
-    </header>
-    
-<article class="article">
-  <p>“Tal till text” på iPhone kan betyda två saker. Det ena är diktering: du pratar, och orden hamnar i appen där du redan skriver. Det andra är transkribering: du spelar in en tanke, ett möte eller en röstanteckning och får en text som du kan kopiera, söka i och återvända till.</p>
-  <p>iPhone har inbyggda verktyg för en del av det. En separat app är intressant när du vill ha text med skiljetecken på många språk — bland annat svenska — en historik du kan söka i, och ett sätt att betala bara för de minuter du faktiskt använder. Den här guiden går igenom skillnaden och hur <a href="/sv/">Speech to text - Transcription</a> fungerar. En sak ska sägas direkt: <strong>du kan prata svenska, men appens gränssnitt är på engelska</strong>.</p>
-
-  <h2>Det som redan finns på iPhone</h2>
-  <p>För korta meddelanden räcker ofta mikrofonen på Apples tangentbord. Då dikterar du rakt in i Meddelanden, Mail eller den app du är i.</p>
-  <p>För inspelningar kan appen Röstmemon transkribera tal på vissa iPhone-modeller. Enligt <a href="https://support.apple.com/guide/iphone/view-a-transcription-iph00953a982/ios" rel="noopener">Apples användarhandbok för iPhone</a> finns ljudtranskribering på <strong>iPhone 12 eller senare</strong>, på engelska (alla varianter), spanska, portugisiska, italienska, franska, tyska, japanska, koreanska, förenklad kinesiska och traditionell kinesiska. Funktionen finns inte i alla länder och regioner. Du kan se transkriptionen medan du spelar in eller efteråt, och kopiera den till en annan app.</p>
-  <p><strong>Svenska finns inte med på Apples lista.</strong> Om du pratar svenska och vill ha en pålitlig transkription av en inspelning räcker Röstmemon alltså inte, enligt den publicerade listan. Då är en dedikerad app ett mer rimligt nästa steg — eller en app som transkriberar svenskt tal direkt på telefonen, om ljudet inte får lämna enheten.</p>
-
-  <h2>Så fungerar den här appen</h2>
-  <p>I Speech to text - Transcription är flödet kort. Du öppnar appen, trycker en gång, pratar, och får tillbaka ren text med skiljetecken på några sekunder. Enligt produktsidan ingår också stycken, och namn, siffror och långa meningar ska hålla sig intakta. Sedan kopierar du texten med ett tryck och klistrar in den i Anteckningar, Mail, Slack eller någon annanstans.</p>
-  <p>Det finns inget konto att skapa och ingen API-nyckel att klistra in. Om du också har en Mac kan du kopiera på iPhone eller iPad och klistra in på datorn med Universell ram (Universal Clipboard).</p>
-  <p>Appen skickar ljudet till en modern talmodell från OpenAI, via en server som utgivaren kör. Du behöver inte installera någon modell själv. Det är en annan typ av app än de som transkriberar helt på iPhone, och det påverkar integriteten — mer om det längre ned.</p>
-
-  <h2>Språk: prata svenska, läs menyer på engelska</h2>
-  <p>Du behöver inte välja språk först. Appen känner av språket automatiskt. I den officiella texten står att du kan tala engelska, svenska eller nästan vilket annat språk som helst. Själva gränssnittet — knappar, inställningar, historik — är på engelska. Det är en avvägning att känna till innan du laddar ned, inte en överraskning som ska dyka upp efteråt.</p>
-
-  <h2>Historik, mappar, moduler och chatt</h2>
-  <p>Varje transkription hamnar i en historik, sorterad efter dag, som en röst-dagbok. Du kan söka i det du har sagt och lägga anteckningar i mappar, också mappar inuti mappar.</p>
-  <p>För sådant du gör ofta kan du bygga en <strong>modul</strong>: en mall med egna fält, till exempel ett träningspass med distans, tid och puls. Spela in i rätt mapp, så sorteras anteckningen in i fälten åt dig. Ett diagram kan sedan visa modulens siffror över tid, utifrån det du sa, utan att du skriver in dem.</p>
-  <p>Chatten tar vid där sökningen slutar. Du kan till exempel fråga vad du bestämde om budgeten, eller be om en sammanfattning av förra veckan, och få ett svar utifrån dina egna transkriptioner. Chatt och moduler använder tokens och debiteras per fråga, inte per ljudminut. Historiken kan exporteras som CSV, JSON eller text.</p>
-
-  <h2>Vad det kostar</h2>
-  <p>Appen är gratis att ladda ned. Det finns ingen prenumeration och inget som förnyas i bakgrunden. Du börjar med gratistokens; utgivaren beskriver det just nu som 50 tokens, ungefär 11 minuters transkribering. Därefter köper du ett tokenpaket i appen när du behöver mer.</p>
-  <p>I den amerikanska App Store kostar paketen 4,99 dollar för 500 tokens, 9,99 dollar för 1&nbsp;000 och 19,99 dollar för 2&nbsp;000. App Store visar priset i din valuta; de exakta kronpriserna ska du läsa i butiken, inte här. Utgivaren uppger att transkribering kostar ungefär 4,5 tokens per ljudminut, avrundat uppåt till hela tokens. Minutberäkningen kan ändras om priset ändras. Mer finns under <a href="/sv/#pris">pris på startsidan</a>.</p>
-
-  <h2>Vad som händer med ljudet</h2>
-  <p>Det här är inte en offline-app och inte transkribering som bara körs på telefonen. Innan något skickas visar appen vad som skickas och vem som tar emot det, och ber om ditt godkännande först. Den frågan kan du senare stänga av.</p>
-  <ul>
-    <li>Ljudet går via utgivarens server till OpenAI för att bli text.</li>
-    <li>Ljudfilen raderas från telefonen när texten kommit tillbaka.</li>
-    <li>Själva transkriptionen sparas på din enhet, inte på utgivarens server.</li>
-    <li>Enligt den officiella texten finns ingen reklam och ingen spårning, och du skapar inget konto.</li>
-  </ul>
-  <p>Om du använder chatt eller moduler skickas också en del av anteckningstexten, så att svaret eller fälten kan baseras på det du sagt. Läs <a href="https://techlara.se/stt-privacypolicy">integritetspolicyn</a> och den korta genomgången under <a href="/sv/#integritet">Integritet</a>.</p>
-  <p>Om en inspelning inte får lämna telefonen — ett känsligt samtal, eller flygplansläge — är en app som transkriberar på enheten ett bättre val. Det finns sådana, bland annat med uttryckligt stöd för svenska. Den här appen är byggd för bekvämlighet och språktäckning, med ett samtyckessteg, inte för att hålla ljudet kvar på enheten.</p>
-
-  <h2>iPhone, iPad, Android och Mac</h2>
-  <p>iPhone- och iPad-appen kräver iOS eller iPadOS 16.4 eller senare. Samma produkt finns på Google Play för Android. På Mac kan du klistra in från telefonen med Universell ram. För diktering som skrivs in i den app du står i hänvisar utgivaren till en separat Mac-app, <a href="https://techlara.se/appar/tal-till-text/mac">Hita</a>, med en egen licens. Hita är inte samma program som iPhone-appen.</p>
-
-  <div class="article-cta">
-    <h2>Ladda ned appen</h2>
-    <p>Speech to text - Transcription är gratis att ladda ned till iPhone, iPad och Android. Du får gratistokens att börja med, och det finns ingen prenumeration.</p>
-    <div class="store-badges">
-  <a href="https://apps.apple.com/app/speech-to-text-transcription/id6754833030" rel="noopener">
-    <img class="badge-apple" src="/images/app-store-sv.svg" alt="Ladda ned i App Store" height="46" width="138">
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=co.motionapps.speechtotext" rel="noopener">
-    <img class="badge-google" src="/images/google-play-sv.png" alt="Hämta den på Google Play" height="68" width="176">
-  </a>
-</div>
-  </div>
-  <p class="related">Engelsk motsvarighet: <a href="/guides/speech-to-text-iphone/">Speech to text for iPhone</a>. Se också <a href="/guides/transcribe-audio-iphone/">How to transcribe audio on your iPhone</a> (på engelska).</p>
-</article>
-
-  </main>
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div>
-      <h2>Speech to Text</h2>
-      <p>En tal-till-text-app från Motion Apps AB. Inget konto, ingen API-nyckel och ingen prenumeration.</p>
-    </div>
-    <div>
-      <h2>Sidor</h2>
-      <ul>
-        <li><a href="/sv/">Startsida</a></li>
-        <li><a href="/sv/guider/">Guider</a></li>
-        <li><a href="/sv/#pris">Pris</a></li>
-        <li><a href="/sv/#integritet">Integritet</a></li>
-        <li><a href="/">English</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Länkar</h2>
-      <ul>
-        <li><a href="https://apps.apple.com/app/speech-to-text-transcription/id6754833030" rel="noopener">App Store</a></li>
-        <li><a href="https://play.google.com/store/apps/details?id=co.motionapps.speechtotext" rel="noopener">Google Play</a></li>
-        <li><a href="https://techlara.se/appar/tal-till-text/mac" rel="noopener">Hita till Mac</a></li>
-        <li><a href="https://techlara.se">Techlära</a></li>
-        <li><a href="https://techlara.se/stt-privacypolicy">Integritetspolicy</a></li>
-        <li><a href="mailto:hej@techlara.se">hej@techlara.se</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap legal">
-    <p>© 2026 Motion Apps AB. Speech to text - Transcription. Priser i tabellen är från den amerikanska App Store och kan visas i din valuta i butiken.</p>
-  </div>
-</footer>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/index-DmguBJ_y.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Dz4-nLu_.css">
+</head>
+<body>
+  <div id="root"><a class="skip" href="#content">Hoppa till innehållet</a><header class="site-header"><div class="wrap header-inner"><a class="logo" href="/sv/"><img src="/images/app-icon.png" width="32" height="32" alt=""/>Speech to Text</a><input type="checkbox" id="nav-toggle" class="nav-toggle"/><label class="nav-btn" for="nav-toggle">Meny</label><nav class="site-nav" aria-label="Primary"><a href="/sv/#sa-funkar-det">Så fungerar det</a><a href="/sv/#funktioner">Funktioner</a><a href="/sv/#pris">Pris</a><a href="/sv/#integritet">Integritet</a><a aria-current="page" href="/sv/guider/">Guider</a><a class="lang-switch" lang="en" href="/guides/speech-to-text-iphone/">English</a></nav></div></header><main id="content"><header class="article-hero"><div class="wrap" style="width:min(calc(100% - 2rem), 42rem)"><p class="kicker-row"><span class="eyebrow" style="margin:0">Guide</span><span>Publicerad 2 december 2026</span></p><h1>Tal till text på iPhone: prata, få ren text, kopiera</h1><p class="lede">Så fungerar tal till text på iPhone: inbyggda verktyg, och en app som gör det du säger till text med skiljetecken — utan prenumeration. Gränssnittet är på engelska; du kan prata svenska.</p></div></header><article class="article"><p>“Tal till text” på iPhone kan betyda två saker. Det ena är diktering: du pratar, och orden hamnar i appen där du redan skriver. Det andra är transkribering: du spelar in en tanke, ett möte eller en röstanteckning och får en text som du kan kopiera, söka i och återvända till.</p><p>iPhone har inbyggda verktyg för en del av det. En separat app är intressant när du vill ha text med skiljetecken på många språk — bland annat svenska — en historik du kan söka i, och ett sätt att betala bara för de minuter du faktiskt använder. Den här guiden går igenom skillnaden och hur <a href="/sv/">Speech to text - Transcription</a> <!-- -->fungerar. En sak ska sägas direkt:<!-- --> <strong>du kan prata svenska, men appens gränssnitt är på engelska</strong>.</p><h2>Det som redan finns på iPhone</h2><p>För korta meddelanden räcker ofta mikrofonen på Apples tangentbord. Då dikterar du rakt in i Meddelanden, Mail eller den app du är i.</p><p>För inspelningar kan appen Röstmemon transkribera tal på vissa iPhone-modeller. Enligt<!-- --> <a href="https://support.apple.com/guide/iphone/view-a-transcription-iph00953a982/ios" rel="noopener">Apples användarhandbok för iPhone</a> <!-- -->finns ljudtranskribering på <strong>iPhone 12 eller senare</strong>, på engelska (alla varianter), spanska, portugisiska, italienska, franska, tyska, japanska, koreanska, förenklad kinesiska och traditionell kinesiska. Funktionen finns inte i alla länder och regioner. Du kan se transkriptionen medan du spelar in eller efteråt, och kopiera den till en annan app.</p><p><strong>Svenska finns inte med på Apples lista.</strong> Om du pratar svenska och vill ha en pålitlig transkription av en inspelning räcker Röstmemon alltså inte, enligt den publicerade listan. Då är en dedikerad app ett mer rimligt nästa steg — eller en app som transkriberar svenskt tal direkt på telefonen, om ljudet inte får lämna enheten.</p><h2>Så fungerar den här appen</h2><p>I Speech to text - Transcription är flödet kort. Du öppnar appen, trycker en gång, pratar, och får tillbaka ren text med skiljetecken på några sekunder. Enligt produktsidan ingår också stycken, och namn, siffror och långa meningar ska hålla sig intakta. Sedan kopierar du texten med ett tryck och klistrar in den i Anteckningar, Mail, Slack eller någon annanstans.</p><p>Det finns inget konto att skapa och ingen API-nyckel att klistra in. Om du också har en Mac kan du kopiera på iPhone eller iPad och klistra in på datorn med Universell ram (Universal Clipboard).</p><p>Appen skickar ljudet till en modern talmodell från OpenAI, via en server som utgivaren kör. Du behöver inte installera någon modell själv. Det är en annan typ av app än de som transkriberar helt på iPhone, och det påverkar integriteten — mer om det längre ned.</p><h2>Språk: prata svenska, läs menyer på engelska</h2><p>Du behöver inte välja språk först. Appen känner av språket automatiskt. I den officiella texten står att du kan tala engelska, svenska eller nästan vilket annat språk som helst. Själva gränssnittet — knappar, inställningar, historik — är på engelska. Det är en avvägning att känna till innan du laddar ned, inte en överraskning som ska dyka upp efteråt.</p><h2>Historik, mappar, moduler och chatt</h2><p>Varje transkription hamnar i en historik, sorterad efter dag, som en röst-dagbok. Du kan söka i det du har sagt och lägga anteckningar i mappar, också mappar inuti mappar.</p><p>För sådant du gör ofta kan du bygga en <strong>modul</strong>: en mall med egna fält, till exempel ett träningspass med distans, tid och puls. Spela in i rätt mapp, så sorteras anteckningen in i fälten åt dig. Ett diagram kan sedan visa modulens siffror över tid, utifrån det du sa, utan att du skriver in dem.</p><p>Chatten tar vid där sökningen slutar. Du kan till exempel fråga vad du bestämde om budgeten, eller be om en sammanfattning av förra veckan, och få ett svar utifrån dina egna transkriptioner. Chatt och moduler använder tokens och debiteras per fråga, inte per ljudminut. Historiken kan exporteras som CSV, JSON eller text.</p><h2>Vad det kostar</h2><p>Appen är gratis att ladda ned. Det finns ingen prenumeration och inget som förnyas i bakgrunden. Du börjar med gratistokens; utgivaren beskriver det just nu som 50 tokens, ungefär 11 minuters transkribering. Därefter köper du ett tokenpaket i appen när du behöver mer.</p><p>I den amerikanska App Store kostar paketen 4,99 dollar för 500 tokens, 9,99 dollar för 1 000 och 19,99 dollar för 2 000. App Store visar priset i din valuta; de exakta kronpriserna ska du läsa i butiken, inte här. Utgivaren uppger att transkribering kostar ungefär 4,5 tokens per ljudminut, avrundat uppåt till hela tokens. Minutberäkningen kan ändras om priset ändras. Mer finns under<!-- --> <a href="/sv/#pris">pris på startsidan</a>.</p><h2>Vad som händer med ljudet</h2><p>Det här är inte en offline-app och inte transkribering som bara körs på telefonen. Innan något skickas visar appen vad som skickas och vem som tar emot det, och ber om ditt godkännande först. Den frågan kan du senare stänga av.</p><ul><li>Ljudet går via utgivarens server till OpenAI för att bli text.</li><li>Ljudfilen raderas från telefonen när texten kommit tillbaka.</li><li>Själva transkriptionen sparas på din enhet, inte på utgivarens server.</li><li>Enligt den officiella texten finns ingen reklam och ingen spårning, och du skapar inget konto.</li></ul><p>Om du använder chatt eller moduler skickas också en del av anteckningstexten, så att svaret eller fälten kan baseras på det du sagt. Läs <a href="https://techlara.se/stt-privacypolicy">integritetspolicyn</a> och den korta genomgången under <a href="/sv/#integritet">Integritet</a>.</p><p>Om en inspelning inte får lämna telefonen — ett känsligt samtal, eller flygplansläge — är en app som transkriberar på enheten ett bättre val. Det finns sådana, bland annat med uttryckligt stöd för svenska. Den här appen är byggd för bekvämlighet och språktäckning, med ett samtyckessteg, inte för att hålla ljudet kvar på enheten.</p><h2>iPhone, iPad, Android och Mac</h2><p>iPhone- och iPad-appen kräver iOS eller iPadOS 16.4 eller senare. Samma produkt finns på Google Play för Android. På Mac kan du klistra in från telefonen med Universell ram. För diktering som skrivs in i den app du står i hänvisar utgivaren till en separat Mac-app,<!-- --> <a href="https://techlara.se/appar/tal-till-text/mac">Hita</a>, med en egen licens. Hita är inte samma program som iPhone-appen.</p><div class="article-cta"><h2>Ladda ned appen</h2><p>Speech to text - Transcription är gratis att ladda ned till iPhone, iPad och Android. Du får gratistokens att börja med, och det finns ingen prenumeration.</p><div class="store-badges"><a href="https://apps.apple.com/app/speech-to-text-transcription/id6754833030" rel="noopener"><img class="badge-apple" src="/images/app-store-sv.svg" alt="Ladda ned i App Store" height="46" width="138"/></a><a href="https://play.google.com/store/apps/details?id=co.motionapps.speechtotext" rel="noopener"><img class="badge-google" src="/images/google-play-sv.png" alt="Hämta den på Google Play" height="68" width="176"/></a></div></div><p class="related">Engelsk motsvarighet:<!-- --> <a href="/guides/speech-to-text-iphone/">Speech to text for iPhone</a>. Se också<!-- --> <a href="/guides/transcribe-audio-iphone/">How to transcribe audio on your iPhone</a> <!-- -->(på engelska).</p></article></main><footer class="site-footer"><div class="wrap footer-grid"><div><h2>Speech to Text</h2><p>En tal-till-text-app från Motion Apps AB. Inget konto, ingen API-nyckel och ingen prenumeration.</p></div><div><h2>Sidor</h2><ul><li><a href="/sv/">Startsida</a></li><li><a href="/sv/guider/">Guider</a></li><li><a href="/sv/#pris">Pris</a></li><li><a href="/sv/#integritet">Integritet</a></li><li><a href="/">English</a></li></ul></div><div><h2>Länkar</h2><ul><li><a href="https://apps.apple.com/app/speech-to-text-transcription/id6754833030" rel="noopener">App Store</a></li><li><a href="https://play.google.com/store/apps/details?id=co.motionapps.speechtotext" rel="noopener">Google Play</a></li><li><a href="https://techlara.se/appar/tal-till-text/mac" rel="noopener">Hita till Mac</a></li><li><a href="https://techlara.se">Techlära</a></li><li><a href="https://techlara.se/stt-privacypolicy">Integritetspolicy</a></li><li><a href="mailto:hej@techlara.se">hej@techlara.se</a></li></ul></div></div><div class="wrap legal"><p>© 2026 Motion Apps AB. Speech to text - Transcription. Priser i tabellen är från den amerikanska App Store och kan visas i din valuta i butiken.</p></div></footer></div>
 </body>
 </html>
