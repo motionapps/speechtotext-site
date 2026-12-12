@@ -2,65 +2,65 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://speechtotext.tech/</loc>
+    <loc>https://speechtotext.live/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.tech/sv/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.live/sv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/"/>
   </url>
   <url>
-    <loc>https://speechtotext.tech/sv/</loc>
+    <loc>https://speechtotext.live/sv/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.tech/sv/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.live/sv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/"/>
   </url>
   <url>
-    <loc>https://speechtotext.tech/guides/</loc>
+    <loc>https://speechtotext.live/guides/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/guides/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.tech/sv/guider/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/guides/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.live/sv/guider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/guides/"/>
   </url>
   <url>
-    <loc>https://speechtotext.tech/sv/guider/</loc>
+    <loc>https://speechtotext.live/sv/guider/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/guides/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.tech/sv/guider/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/guides/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.live/sv/guider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/guides/"/>
   </url>
   <url>
-    <loc>https://speechtotext.tech/guides/speech-to-text-iphone/</loc>
+    <loc>https://speechtotext.live/guides/speech-to-text-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/guides/speech-to-text-iphone/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.tech/sv/guider/tal-till-text-iphone/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/guides/speech-to-text-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/guides/speech-to-text-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.live/sv/guider/tal-till-text-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/guides/speech-to-text-iphone/"/>
   </url>
   <url>
-    <loc>https://speechtotext.tech/sv/guider/tal-till-text-iphone/</loc>
+    <loc>https://speechtotext.live/sv/guider/tal-till-text-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/guides/speech-to-text-iphone/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.tech/sv/guider/tal-till-text-iphone/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/guides/speech-to-text-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/guides/speech-to-text-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://speechtotext.live/sv/guider/tal-till-text-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/guides/speech-to-text-iphone/"/>
   </url>
   <url>
-    <loc>https://speechtotext.tech/guides/transcribe-audio-iphone/</loc>
+    <loc>https://speechtotext.live/guides/transcribe-audio-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.tech/guides/transcribe-audio-iphone/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.tech/guides/transcribe-audio-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speechtotext.live/guides/transcribe-audio-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://speechtotext.live/guides/transcribe-audio-iphone/"/>
   </url>
 </urlset>

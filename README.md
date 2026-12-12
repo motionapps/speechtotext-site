@@ -1,4 +1,4 @@
-# speechtotext.tech — static site
+# speechtotext.live — static site
 
 Plain HTML and CSS. No build step, no JavaScript required. Upload the contents of this folder to the domain root (for example `public_html/`) over FTP or the host’s file manager.
 
