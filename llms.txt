@@ -1,0 +1,25 @@
+# Speech to Text
+
+> Speech to text - Transcription is an app for iPhone, iPad and Android: tap once, talk, and get clean, punctuated text you can copy anywhere. Voice notes in nested folders, templates (modules) that fill their own fields, progress charts, and chat with your own notes. No account, no API key and no subscription: free tokens to start, then token packs. Audio is transcribed by OpenAI through the publisher's server after the user agrees; the audio file is deleted from the phone once the text comes back, and transcripts are stored on the device. The app interface is in English; it detects almost any spoken language. Publisher: Motion Apps AB (techlara.se).
+
+## Pages
+
+- [Home](https://speechtotext.live/): what the app does, pricing, privacy and FAQ
+- [Hem (svenska)](https://speechtotext.live/sv/): the same in Swedish
+- [Hita for Mac](https://speechtotext.live/mac/): the publisher's separate Mac menu-bar app for dictation into any app, file search, mail search and snippets; one-time purchase, 14-day trial
+
+## Guides
+
+- [Speech to text for iPhone](https://speechtotext.live/guides/speech-to-text-iphone/): built-in dictation and Voice Memos versus a dedicated app
+- [How to transcribe audio on your iPhone](https://speechtotext.live/guides/transcribe-audio-iphone/): Voice Memos transcription, recording in the app, and what it does not import
+- [Speech to text on Android](https://speechtotext.live/guides/speech-to-text-android/): keyboard voice typing versus the app on Google Play
+- [Voice notes to text](https://speechtotext.live/guides/voice-notes-to-text/): a searchable voice diary with folders, modules, charts and chat
+- [Speech to text without a subscription](https://speechtotext.live/guides/speech-to-text-without-subscription/): pricing models and how per-use cost adds up
+- [Tal till text på iPhone](https://speechtotext.live/sv/guider/tal-till-text-iphone/): Swedish guide
+- [Så transkriberar du ljud på iPhone](https://speechtotext.live/sv/guider/transkribera-ljud-iphone/): Swedish guide
+
+## Links
+
+- [App Store](https://apps.apple.com/app/speech-to-text-transcription/id6754833030)
+- [Google Play](https://play.google.com/store/apps/details?id=co.motionapps.speechtotext)
+- [Privacy policy](https://techlara.se/stt-privacypolicy)
